@@ -1,6 +1,6 @@
 # 🎵 洛雪音乐（LX Music）客户端 & 音源合集
 
-> 客户端链接来自各项目 GitHub Releases；音源每周一由 GitHub Actions 自动检测并更新（最近检测：2026-11-23）。
+> 客户端链接来自各项目 GitHub Releases；音源每周一由 GitHub Actions 自动检测并更新（最近检测：2026-11-30）。
 >
 > 🌐 **一键复制网页**：https://passionsu-su.github.io/lx-music/
 >
@@ -53,7 +53,7 @@
 | 幻音音源 | `huanyin` | v3 | ✅ 可用 | `https://raw.githubusercontent.com/pdone/lx-music-source/main/huanyin/latest.js` | `https://ghproxy.net/https://raw.githubusercontent.com/pdone/lx-music-source/main/huanyin/latest.js` |
 | 聚合API接口 (CF) | `juhe` | 3 | ✅ 可用 | `https://raw.githubusercontent.com/pdone/lx-music-source/main/juhe/latest.js` | `https://ghproxy.net/https://raw.githubusercontent.com/pdone/lx-music-source/main/juhe/latest.js` |
 | 全豆要 [聚合音源] | `qdy` | 9.3 93特供版 DeepSeek优化 | ✅ 可用 | `https://raw.githubusercontent.com/pdone/lx-music-source/main/qdy/latest.js` | `https://ghproxy.net/https://raw.githubusercontent.com/pdone/lx-music-source/main/qdy/latest.js` |
-| 星海音乐源 | `xinghai` | v3.2.18 | ✅ 可用 | `https://raw.githubusercontent.com/pdone/lx-music-source/main/xinghai/latest.js` | `https://ghproxy.net/https://raw.githubusercontent.com/pdone/lx-music-source/main/xinghai/latest.js` |
+| 星海音乐源 | `xinghai` | v3.2.22 | ✅ 可用 | `https://raw.githubusercontent.com/pdone/lx-music-source/main/xinghai/latest.js` | `https://ghproxy.net/https://raw.githubusercontent.com/pdone/lx-music-source/main/xinghai/latest.js` |
 | fish_music | `fish` | 1.9.0 | ✅ 可用 | `https://raw.githubusercontent.com/pdone/lx-music-source/main/fish/latest.js` | `https://ghproxy.net/https://raw.githubusercontent.com/pdone/lx-music-source/main/fish/latest.js` |
 | 𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ | `helloworld` | 260925 | ✅ 可用 | `https://raw.githubusercontent.com/pdone/lx-music-source/main/helloworld/latest.js` | `https://ghproxy.net/https://raw.githubusercontent.com/pdone/lx-music-source/main/helloworld/latest.js` |
 | HYWmusic_公益版 | `hyw` | v1.2.0 | ✅ 可用 | `https://raw.githubusercontent.com/pdone/lx-music-source/main/hyw/latest.js` | `https://ghproxy.net/https://raw.githubusercontent.com/pdone/lx-music-source/main/hyw/latest.js` |
